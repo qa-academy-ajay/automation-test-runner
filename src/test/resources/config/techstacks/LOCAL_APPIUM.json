@@ -1,0 +1,14 @@
+[
+  {
+    "serverName": "appium",
+    "automationName": "UiAutomator2",
+    "platformName": "android",
+    "platformVersion": "",
+    "deviceName": "Redmi Note 9 Pro",
+    "app": "",
+    "appPackage": "",
+    "appActivity": "",
+    "browserName": "chrome",
+    "chromedriverExecutableDir": "lib/drivers/windows"
+  }
+]

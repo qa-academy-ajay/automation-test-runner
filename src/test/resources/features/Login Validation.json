@@ -1,0 +1,31 @@
+{
+  "Web Automation One": {
+  },
+  "Web Automation Two": {
+    "firstname2": "Two",
+    "lastname2": "kumar",
+    "mobile2": "2222222",
+    "password2": "ajay@2222"
+  },
+  "Mobile Automation": {
+    "firstname": "Two",
+    "lastname": "kumar",
+    "mobile": "222222222",
+    "password": "ajay@1234"
+  },
+  "PDF Automation": {
+    "firstname": "Two",
+    "lastname": "kumar",
+    "mobile": "222222222",
+    "password": "ajay@1234"
+  },
+  "API Automation": {
+
+  },
+  "Database Automation": {
+    "firstname": "Two",
+    "lastname": "kumar",
+    "mobile": "222222222",
+    "password": "ajay@1234"
+  }
+}

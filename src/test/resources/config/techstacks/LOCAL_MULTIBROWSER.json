@@ -1,0 +1,11 @@
+[
+  {
+    "serverName": "local",
+    "browserName": "chrome"
+  },
+  {
+    "serverName": "local",
+    "browserName": "MicrosoftEdge"
+  }
+
+]
